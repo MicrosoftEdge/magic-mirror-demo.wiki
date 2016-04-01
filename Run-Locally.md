@@ -1,12 +1,12 @@
-##Run Locally
+#Run Locally
 
 This will page will teach you how you can get the Magic Mirror app and server running locally.
 
-###Prerequisites
+##Prerequisites
 
 Begin with installing [Node](https://nodejs.org/en/).
 
-###Setting up a local server
+##Setting up a local server
 
 To run the project locally, clone the project and navigate to the root folder through the command prompt. Once there, run the following commands:
 ```
@@ -19,7 +19,7 @@ On the prompt, you will see that the there is a warning regarding connecting to 
 
 You will have to make your own environment.json file. Instructions for doing this will be provided soon.
 
-###Making a UWP hosted web app
+##Making a UWP hosted web app
 
 Once you have set your local environment variables, you'll need to create UWP hosted web app that points to the local server.
 
@@ -36,7 +36,9 @@ If you are not using Visual Studio, you can open the `package.appxmanifest` and 
 
 If you are developeing on Windows, we have provided a dummy UWP app that you can run locally. It is located in **\Magic Mirror UWP App** folder.
 
-###Setting up Node IDE in Visual Studio 2015 for backend debugging
+#Debugging 
+
+##Setting up Node IDE in Visual Studio 2015 for backend debugging
 
 There is a great VS plugin that can enable you to debug your node project.
 
@@ -51,7 +53,7 @@ Here are the steps to set it up.
 7. Done
 
 
-###Tips for Newcomers Using Node.js###
+##Tips for Newcomers Using Node.js###
 We are using the following technologies to build our view:
 
 * [Express](http://expressjs.com/)
