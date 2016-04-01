@@ -1,5 +1,7 @@
 ##Run Locally
 
+This will page will teach you how you can get the Magic Mirror app and server running locally.
+
 ###Prerequisites
 
 Begin with installing [Node](https://nodejs.org/en/).
